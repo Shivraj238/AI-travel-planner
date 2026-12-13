@@ -5,7 +5,7 @@ require("dotenv").config();
 const { GoogleGenerativeAI } = require("@google/generative-ai");
 
 const app = express();
-app.use(cors({ origin: "http://localhost:5173" }));
+app.use(cors({ origin: ["http://localhost:5173", "https://ai-travel-planner-sixblue.vercel.app"] }));
 app.use(express.json());
 
 const limiter = rateLimit({
